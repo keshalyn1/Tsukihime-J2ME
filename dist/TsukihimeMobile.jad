@@ -1,0 +1,8 @@
+MIDlet-1: Midlet, , tsukihimemobile.Midlet
+MIDlet-Jar-Size: 83875
+MIDlet-Jar-URL: TsukihimeMobile.jar
+MIDlet-Name: TsukihimeMobile
+MIDlet-Vendor: Vendor
+MIDlet-Version: 1.0
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
